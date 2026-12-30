@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ImageCompressor</string>
+    <string name="strImageCompress">Image Compressor</string>
+    <string name="strImageCompressContent">Reduce image size without unnecessary quality loss</string>
+    <string name="strImageComparison">Image Comparison</string>
+    <string name="strOriginal">ORIGINAL</string>
+    <string name="strMb">-- MB</string>
+    <string name="strOriginalSize">Original size</string>
+    <string name="strCompressed">COMPRESSED</string>
+    <string name="strKb">-- KB</string>
+    <string name="strCompressedSize">Compressed size</string>
+    <string name="strYouSaved">You saved</string>
+    <string name="strSmaller">75% smaller</string>
+    <string name="strCompressionQuality">Compression Quality</string>
+    <string name="strSmallerSize">Smaller size</string>
+    <string name="str65">65%</string>
+    <string name="strBetterQuality">Better quality</string>
+    <string name="strChooseImage">Choose Image</string>
+    <string name="strCompress">Compress</string>
+    <string name="strPermission">Storage permission is required to save images</string>
+    <string name="strUnableToLoad">Unable to load default sample image</string>
+    <string name="strPleaseChooseImage">Please choose an image first</string>
+    <string name="strUnableToDisplay">Unable to display compressed image</string>
+    <string name="strCompressedSucess">Image compressed successfully!</string>
+    <string name="strCompressImageFirst">Please compress an image first</string>
+    <string name="strImageSaved">Image saved to Pictures/Image Compressor</string>
+</resources>
