@@ -82,6 +82,10 @@ Ideas for extending this project:
 -   Custom image resolution.
 -   Image sharing functionality.
 
+## 🌐 Explore More Photo Editing Tools
+
+Looking for more creative photo editing tools? Explore [Foto Grid](https://fotogrid.in), a platform for creating photo collages, Instagram carousels, and customized photo designs.
+
 ## 🤝 Contributions
 
 Contributions and suggestions are welcome. Feel free to fork this

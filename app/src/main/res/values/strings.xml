@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">ImageCompressor</string>
+    <string name="app_name">Image Compressor</string>
     <string name="strImageCompress">Image Compressor</string>
     <string name="strImageCompressContent">Reduce image size without unnecessary quality loss</string>
     <string name="strImageComparison">Image Comparison</string>
@@ -21,7 +21,7 @@
     <string name="strUnableToLoad">Unable to load default sample image</string>
     <string name="strPleaseChooseImage">Please choose an image first</string>
     <string name="strUnableToDisplay">Unable to display compressed image</string>
-    <string name="strCompressedSucess">Image compressed successfully!</string>
+    <string name="strCompressedSuccess">Image compressed successfully!</string>
     <string name="strCompressImageFirst">Please compress an image first</string>
     <string name="strImageSaved">Image saved to Pictures/Image Compressor</string>
 </resources>

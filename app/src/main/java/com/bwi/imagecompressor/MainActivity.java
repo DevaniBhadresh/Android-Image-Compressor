@@ -591,7 +591,7 @@ public class MainActivity extends AppCompatActivity {
         btnSave.setVisibility(View.VISIBLE);
         Toast.makeText(
                 this,
-                R.string.strCompressedSucess,
+                R.string.strCompressedSuccess,
                 Toast.LENGTH_SHORT
         ).show();
     }
